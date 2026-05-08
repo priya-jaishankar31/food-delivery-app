@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+}
+
+.footer {
+  background: linear-gradient(to right, #062d1f, #0b3d2e);
+  color: #b5f5d5;
+  padding: 50px 60px 20px;
+  margin-top: auto; /* pushes footer to bottom */
+  
+}
+
+/* GRID */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+/* SECTION BASE */
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-left ul {
+  list-style: none;
+}
+
+.footer-left li {
+  margin-bottom: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-left li:hover {
+  color: #00ff99;
+}
+
+.rewards-btn {
+  margin-top: 20px;
+  background: #0f6d4d;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.3s;
+}
+
+.rewards-btn:hover {
+  background: #00c97a;
+}
+
+.footer-center {
+  text-align: center;
+  align-items: center;
+}
+
+.footer-center img {
+  max-width: 220px;
+  height: auto;
+}
+
+.footer-center p {
+  margin: 12px 0;
+  color: #8fd9b6;
+  font-size: 14px;
+}
+
+/* SOCIAL */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 20px;
+}
+
+.social-icons svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icons svg:hover {
+  color: #00ff99;
+  transform: scale(1.1);
+}
+
+.footer-right {
+  max-width: 320px;
+}
+
+.footer-right h3 {
+  color: #00ff99;
+  margin-bottom: 10px;
+}
+
+.footer-right p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.footer-right h4 {
+  margin-top: 12px;
+  color: #00ff99;
+  font-size: 14px;
+}
+
+.payments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 12px;
+  color: #7edcb5;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 15px;
+}
