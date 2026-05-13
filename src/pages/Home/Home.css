@@ -11,11 +11,6 @@
   border-radius: 30px;
   font-size: 15px;
   font-weight: 600;
-  cursor: pointer;
-  width: fit-content;
-  transition: 0.3s;
-  display: flex;
-  align-items: center;
 }
 
 .order-button:hover {

@@ -56,7 +56,7 @@ export default function Navbar({ onSearch }) {
 
         <FaUser onClick={() => navigate('/my-account')} />
 
-        <li className="cart-icon" onClick={() => navigate("/cart")}>
+        <li className="cart-icon" onClick={() => navigate('/cart')}>
           <FaShoppingCart />
           {totalQty > 0 && (
             <span className="cart-count">{totalQty}</span>
